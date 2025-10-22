@@ -1,0 +1,49 @@
+body{
+    margin: 0px;
+}
+header{
+    width: 1920px;
+    height: 114px;
+    background-color: #8C6F6F;
+    position: relative;
+
+}
+.header__container{
+    width: 100%;
+    height: 114px;
+}
+.header__content{
+    max-height: 114px;
+    width: 100%;
+    position: absolute;
+    display: inline-flex;
+    justify-content: space-between;
+}
+.header__links{
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 245px;
+    align-items: center;
+    list-style: none;
+}
+.header__menu{
+    font-size: 36px;
+    font: bold;
+    color: #F0B4B4;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000
+}
+.header__characters a{
+    font-size: 36px;
+    font: bold;
+    color: #B190F5;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000
+}
+.header__items a{
+    font-size: 36px;
+    font: bold;
+    color: #F0B4B4;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000
+}
+li { cursor: default; }
+a { all: unset;}
+a { cursor: pointer; }
